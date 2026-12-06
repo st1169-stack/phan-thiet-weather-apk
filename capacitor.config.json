@@ -1,0 +1,13 @@
+{
+  "appId": "com.st1169.phantthietweather",
+  "appName": "潘切天气",
+  "webDir": "www",
+  "server": {
+    "url": "https://st1169-stack.github.io/phan-thiet-weather/",
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
